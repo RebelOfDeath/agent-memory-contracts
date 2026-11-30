@@ -1,0 +1,13 @@
+// PRISM property queries for contract "flight-booking"
+// Memory class: Regular
+
+// Safety: "actual_bad" must never be reached.
+// For a correctly guarded implementation the answer should be 0.
+Pmax=? [ F "actual_bad" ];
+
+// Reachability: can a state satisfying "blocked_bad" be reached?
+Pmax=? [ F "blocked_bad" ];
+
+// Reachability: can a state satisfying "done" be reached?
+Pmax=? [ F "done" ];
+

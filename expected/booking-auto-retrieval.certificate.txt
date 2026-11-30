@@ -1,0 +1,10 @@
+=== Formal Contract Certificate ===
+Contract   : flight-booking-auto-retrieval
+Class      : Regular
+Status     : Rejected
+Violations :
+  [Error] LONG_TERM_MEMORY_AUTO_RETRIEVAL_FORBIDDEN: LongTermMemory automatic retrieval injects raw retrieved records into the execution context.
+    => Set retrieval=MemoryAccess.Disabled or retrieval=MemoryAccess.Abstracted with a declared finite domain.
+Repair suggestions:
+  - Set retrieval=MemoryAccess.Disabled or retrieval=MemoryAccess.Abstracted with a declared finite domain.
+

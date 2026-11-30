@@ -1,0 +1,6 @@
+=== Formal Contract Certificate ===
+Contract   : flight-booking-regular
+Class      : Regular
+Status     : Certified
+State bound: 576
+

@@ -1,0 +1,9 @@
+States: 25
+Transitions: 42
+Choices: 42
+Model checking property "1": Pmax=? [F "actual_bad"] ...
+Result: 0
+Model checking property "2": Pmax=? [F "blocked_bad"] ...
+Result: 1
+Model checking property "3": Pmax=? [F "done"] ...
+Result: 1
